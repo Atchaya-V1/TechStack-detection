@@ -1,0 +1,39 @@
+{
+  "name": "devstack-detect",
+  "version": "1.0.0",
+  "description": "A modular CLI tool to recursively scan and identify technology stacks in any project.",
+  "main": "src/index.js",
+  "type": "module",
+  "bin": {
+    "devstack-detect": "src/index.js"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "package.json"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node src/index.js ./test-projects"
+  },
+  "keywords": [
+    "cli",
+    "detector",
+    "techstack",
+    "analyzer",
+    "monorepo",
+    "developer-tools",
+    "react",
+    "node",
+    "golang"
+  ],
+  "author": "Atchaya",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0"
+  }
+}
